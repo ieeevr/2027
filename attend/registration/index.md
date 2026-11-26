@@ -53,6 +53,14 @@ We're thrilled to invite you to IEEE VR 2027, taking place from 27 February to 3
   <a href="https://icmsaust.eventsair.com/ieee-conference-on-virtual-reality-and-3d-user-interfaces-2027/eoi-form" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Express your interest now</a>
 </div>
 
+## Enquiries
+
+Please direct all enquiries to the [IEEE VR 2027 Secretariat](mailto:IEEEVR@icmsaust.com.au):
+
+**Registration & Accommodation Enquiries**
+**P:** 02 9254 5000
+**E:** [ieeevr@icmsaust.com.au](mailto:ieeevr@icmsaust.com.au)
+
 ## Registration Inclusions
 
 **Full Registration entitlements include:**
