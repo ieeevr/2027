@@ -1,6 +1,7 @@
 {% assign members = site.data.organizing_committee | where: "section", include.section %}
 {% assign email_members = members | where_exp: "m", "m.email" %}
 {% assign email_members = email_members | where_exp: "m", "m.email != ''" %}
+{% assign named_members = members | where_exp: "m", "m.name != ''" %}
 <div class="committee-section-block">
   <div class="section-header">
     <p>{{ include.section }}</p>
@@ -10,9 +11,11 @@
     {% endif %}
   </div>
 
+  {% if named_members.size > 0 %}
   <div class="committee-grid">
-    {% for member in members %}
+    {% for member in named_members %}
       {% include committee-member.html member=member %}
     {% endfor %}
   </div>
+  {% endif %}
 </div>
