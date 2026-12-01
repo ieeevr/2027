@@ -11,8 +11,6 @@ IEEE Virtual Reality 2027 is dedicated to providing a harassment-free conference
 
 As a conference that aims to share ideas and freedom of thought and expression, it is essential that the conference takes place in an environment that recognizes the inherent worth of every person by being respectful of all. All communication should be appropriate for a professional audience including people of many different backgrounds. Attendees violating these rules may be asked to leave the conference without a refund at the sole discretion of the conference organizers. In addition, attendees are subject to the [IEEE Code of Ethics](/2027/assets/attend/ieee_code_of_conduct.pdf).
 
-* Contact: [eventconduct@ieeevr.org](eventconduct@ieeevr.org)
-
 ## Reporting a Breach of the Code of Conduct
 
 If you wish to report a breach of the code of conduct this can be done via email to:
@@ -55,4 +53,4 @@ IEEE believes that science, technology, and engineering are fundamental human ac
 
 IEEE has no tolerance for discrimination, harassment, or bullying in any form at IEEE-related events. All participants have the right to pursue shared interests without harassment or discrimination in an environment that supports diversity and inclusion. Participants are expected to adhere to these principles and respect the rights of others.
 
-IEEE seeks to provide a secure environment at its events. Participants should report any behavior inconsistent with the principles outlined here, to on site staff, security or venue personnel, or to [eventconduct@ieeevr.org](eventconduct@ieeevr.org).
+IEEE seeks to provide a secure environment at its events. Participants should report any behavior inconsistent with the principles outlined here, to on site staff, security or venue personnel.
