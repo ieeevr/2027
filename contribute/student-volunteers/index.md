@@ -39,8 +39,6 @@ Note that we are unable to offer accommodation to all the SVs this year. The app
 
 This year, IEEE VR will take place in Melbourne, Australia. You must be willing to work about **25-30 hours** during the conference. Furthermore, you must be available for SV orientation on Friday, February 26, before the conference begins. Your SV duties will include helping set up the conference environment, assisting speakers and attendees, and more. If you cannot commit to this time frame and this amount of work, please do not take a slot from another willing student.
 
-## Expectations
-
 All full-time undergraduate and graduate students interested in Virtual Reality or related disciplines are eligible. We will consider geographic distance from the conference as well as diversity in the research area.
 
 The following additional considerations will influence volunteer selection:
@@ -53,7 +51,7 @@ The following additional considerations will influence volunteer selection:
 
 ## Application
 
-Applications will be submitted through this form: *(TBA)*
+Applications will be submitted through this form: *https://forms.gle/nvwJhjvWRkUPsuoW9*
 
 ## Contacts
 
