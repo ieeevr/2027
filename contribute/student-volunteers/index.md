@@ -51,7 +51,7 @@ The following additional considerations will influence volunteer selection:
 
 ## Application
 
-Applications will be submitted through this form: *https://forms.gle/nvwJhjvWRkUPsuoW9*
+Applications will be submitted through this form: [https://forms.gle/nvwJhjvWRkUPsuoW9](https://forms.gle/nvwJhjvWRkUPsuoW9)
 
 ## Contacts
 
