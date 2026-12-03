@@ -26,7 +26,7 @@ As examples, here are the Two Best Poster Awards of IEEE VR 2025, especially for
 
 ## **Important Dates**
 
-* **December 2, 2026:** Title, category, abstract (100-120 words) and authors information due  
+* **December 2, 2026:** Title, category, abstract (100 words), authors and senior author reviewer information due 
 * **December 7, 2026:** Two-page pdf extended abstract due (plus optional supplementary material)  
 * **January 6, 2027:** Notification of results  
 * **January 12, 2027:** Camera-ready material and copyright submission via IEEE CPS (to be published in the conference’s abstract and workshop proceedings) and PCS (poster, video, teaser image, and other additional materials)
