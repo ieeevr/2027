@@ -503,6 +503,12 @@ b, strong {
 .sponsor-widget__logos img {
 	display: block;
 }
+.sponsor-widget__logos a {
+	width: 100%;
+}
+.sponsor-widget__logos a img {
+	margin: 0 auto;
+}
 @media screen and (max-width: 900px) {
 	.page__content > .row {
 		grid-template-columns: minmax(0, 1fr);
