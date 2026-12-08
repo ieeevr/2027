@@ -49,6 +49,14 @@ published: true
     height: 140px;
   }
 
+  .sponsor-logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+
   .sponsor-logo img {
     max-width: 100%;
     max-height: 100%;
