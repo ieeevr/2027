@@ -61,6 +61,13 @@ layout: default
       }
   }
 
+  // Hover menus only apply under this media query in style.css; every other device opens menus by tap.
+  var hoverMenuQuery = window.matchMedia ? window.matchMedia("(hover: hover) and (pointer: fine)") : null;
+
+  function usesTapMenus() {
+      return window.innerWidth <= 600 || (hoverMenuQuery !== null && !hoverMenuQuery.matches);
+  }
+
   document.addEventListener("DOMContentLoaded", function() {
       var nav = document.getElementById("myTopnav");
       if (!nav) {
@@ -69,7 +76,7 @@ layout: default
 
       nav.querySelectorAll(".dropdown .dropbtn").forEach(function(button) {
           button.addEventListener("click", function(event) {
-              if (window.innerWidth > 600) {
+              if (!usesTapMenus()) {
                   return;
               }
 
@@ -88,14 +95,21 @@ layout: default
       });
 
       document.addEventListener("click", function(event) {
-          if (window.innerWidth > 600 || nav.contains(event.target)) {
+          if (!usesTapMenus() || nav.contains(event.target)) {
               return;
           }
 
           closeMobileDropdowns();
       });
 
+      // iPad Safari fires resize when its toolbar collapses on scroll; only react to real width changes.
+      var lastWidth = window.innerWidth;
       window.addEventListener("resize", function() {
+          if (window.innerWidth === lastWidth) {
+              return;
+          }
+          lastWidth = window.innerWidth;
+
           if (window.innerWidth > 600) {
               nav.classList.remove("responsive");
               closeMobileDropdowns();
