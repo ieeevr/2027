@@ -6,7 +6,7 @@ layout: default
 <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?version=20240318">
 <link rel="stylesheet" href="{{ '/assets/css/tableStyles.css' | relative_url }}?version=20240318">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?version=20261207-1">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?version=20261216-1">
 
 <button onclick="topFunction()" id="myBtnTop" title="Go to top">Top</button>
 
@@ -68,6 +68,36 @@ layout: default
       return window.innerWidth <= 600 || (hoverMenuQuery !== null && !hoverMenuQuery.matches);
   }
 
+  // Menus open rightwards from their button. One near the right edge of the screen (e.g. Committees on iPad)
+  // would stick out and widen the page, so it opens leftwards instead (.opens-left in style.css).
+  function fitDropdown(dropdown) {
+      var menu = dropdown.querySelector(".dropdown-content");
+      if (!menu) {
+          return;
+      }
+
+      menu.classList.remove("opens-left");
+      if (window.innerWidth <= 600) {
+          return;
+      }
+
+      // Measure even while the menu is still hidden.
+      var hidden = window.getComputedStyle(menu).display === "none";
+      if (hidden) {
+          menu.style.visibility = "hidden";
+          menu.style.display = "block";
+      }
+      var overflowsRight = menu.getBoundingClientRect().right > document.documentElement.clientWidth - 8;
+      if (hidden) {
+          menu.style.display = "";
+          menu.style.visibility = "";
+      }
+
+      if (overflowsRight) {
+          menu.classList.add("opens-left");
+      }
+  }
+
   document.addEventListener("DOMContentLoaded", function() {
       var nav = document.getElementById("myTopnav");
       if (!nav) {
@@ -90,7 +120,21 @@ layout: default
               if (!isOpen) {
                   dropdown.classList.add("is-open");
                   button.setAttribute("aria-expanded", "true");
+                  fitDropdown(dropdown);
               }
+          });
+      });
+
+      // Hover (desktop) and keyboard focus open menus through CSS; fit them as they open.
+      // Skipped on touch screens so iPad Safari does not treat the tap as a hover and swallow it.
+      nav.querySelectorAll(".dropdown").forEach(function(dropdown) {
+          dropdown.addEventListener("mouseenter", function() {
+              if (!usesTapMenus()) {
+                  fitDropdown(dropdown);
+              }
+          });
+          dropdown.addEventListener("focusin", function() {
+              fitDropdown(dropdown);
           });
       });
 
