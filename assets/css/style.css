@@ -12,6 +12,12 @@ img {
 	max-width: 100%;
 	height: auto
 }
+/* Nothing that sticks out may widen the page: iPad Safari would then let it scroll sideways.
+   clip (unlike hidden) keeps position: sticky working. */
+html,
+body {
+	overflow-x: clip;
+}
 .topnav {
 	overflow: visible;
 	background-color: var(--site-primary);
@@ -112,6 +118,11 @@ img {
 .dropdown-content a:focus-visible {
 	background-color: var(--site-primary-tint);
 	color: var(--site-primary);
+}
+/* Set by fitDropdown() in _layouts/ieeevr-default.html when a menu would run past the right edge of the screen. */
+.dropdown-content.opens-left {
+	left: auto;
+	right: 0;
 }
 @media (hover: hover) and (pointer: fine) {
 	.topnav > a:hover,
