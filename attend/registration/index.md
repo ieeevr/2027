@@ -45,6 +45,19 @@ We're thrilled to invite you to IEEE VR 2027, taking place from 27 February to 3
     background-color: var(--site-primary-hover) !important;
     color: #fff !important;
   }
+
+  /* Phones: the one-line banner is wider than the screen, so put the buttons under the text. */
+  @media screen and (max-width: 600px) {
+    .registration-banner {
+      flex-wrap: wrap;
+      row-gap: 0.6rem;
+    }
+
+    .registration-banner__text {
+      flex-basis: 100%;
+      white-space: normal;
+    }
+  }
 </style>
 
 <div class="registration-banner">
